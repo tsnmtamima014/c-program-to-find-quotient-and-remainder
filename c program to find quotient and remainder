@@ -1,0 +1,21 @@
+#include <stdio.h>
+int main() {
+    int dividend, divisor;
+    int quotient, remainder;
+    printf("Enter the dividend: ");
+    scanf("%d", &dividend);
+    printf("Enter the divisor: ");
+    scanf("%d", &divisor);
+    if (divisor == 0) {
+        printf("\nError: Divisor cannot be zero.\n");
+        return 1; 
+    }
+    quotient = dividend / divisor;
+    remainder = dividend % divisor;
+    printf("\n--- Result --- \n");
+    printf("Dividend (ভাজ্য) = %d\n", dividend);
+    printf("Divisor (ভাজক) = %d\n", divisor);
+    printf("Quotient (ভাগফল) = %d\n", quotient);
+    printf("Remainder (ভাগশেষ) = %d\n", remainder);
+return 0;
+}
